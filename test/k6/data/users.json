@@ -1,0 +1,7 @@
+[
+  { "searchTerm": "Notebook", "category": "Computers", "minPrice": 500, "maxPrice": 5000 },
+  { "searchTerm": "Mouse", "category": "Accessories", "minPrice": 10, "maxPrice": 500 },
+  { "searchTerm": "Monitor", "category": "Computers", "minPrice": 300, "maxPrice": 3000 },
+  { "searchTerm": "Teclado", "category": "Accessories", "minPrice": 50, "maxPrice": 800 },
+  { "searchTerm": "Headset", "category": "Audio", "minPrice": 100, "maxPrice": 1500 }
+]
